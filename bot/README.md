@@ -1,6 +1,5 @@
-# 🛒 Marktplaats Bot (Discord)
+# 🛒 Marktplaats Bot
 
-A Discord version of [MarktplaatsNotifier](https://github.com/mustafagedikli616-hub/MarktplaatsNotifier).
 It's a **deal sniper for gaming hardware**: it watches Marktplaats and posts new listings priced under the usual market price in `#marktplaats`, usually within a minute of them going online.
 
 ## What it snipes
