@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Koopjesradar</title>
+  <meta name="description" content="Used gaming hardware on Marktplaats that's priced well under what it normally goes for.">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230f5c4a'/><path d='M6 20h20' stroke='%23cfe8df' stroke-width='3' stroke-linecap='round'/><circle cx='13' cy='20' r='5' fill='%23ffb938'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>Koopjesradar</h1>
+      <p class="lead">Used gaming hardware on Marktplaats, priced well under what it normally goes for.</p>
+    </div>
+    <p class="status" id="status" role="status">Loading finds…</p>
+  </header>
+
+  <section class="controls" aria-label="Filter the finds">
+    <div class="kinds" id="kinds" role="group" aria-label="Type of hardware"></div>
+    <div class="row">
+      <input type="search" id="search" placeholder="Search, like 4070 or Utrecht" aria-label="Search the finds">
+      <label class="field">Sort by
+        <select id="sort">
+          <option value="new">Newest</option>
+          <option value="percent">Most % under normal</option>
+          <option value="euros">Most euros saved</option>
+          <option value="cheap">Lowest price</option>
+        </select>
+      </label>
+      <label class="field">Max price
+        <input type="number" id="max" min="0" step="10" inputmode="numeric" placeholder="any">
+      </label>
+      <label class="check"><input type="checkbox" id="ships"> Can be shipped</label>
+      <label class="check"><input type="checkbox" id="fixed"> Fixed price only</label>
+      <label class="check"><input type="checkbox" id="saved"> Saved only</label>
+    </div>
+  </section>
+
+  <main>
+    <p class="count" id="count"></p>
+    <ul class="deals" id="deals"></ul>
+    <div class="empty" id="empty" hidden></div>
+  </main>
+
+  <footer>
+    <p>The normal price is an estimate from other used listings, so compare before you buy. Pick up and test where you can, and don't pay a stranger up front.</p>
+    <p>Not connected to Marktplaats. Every find links to the original listing.</p>
+  </footer>
+
+  <template id="deal">
+    <li class="deal">
+      <a class="photo" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img alt="" loading="lazy" referrerpolicy="no-referrer"></a>
+      <div class="what">
+        <p class="tags"></p>
+        <h2><a target="_blank" rel="noopener noreferrer"></a></h2>
+        <p class="title"></p>
+        <p class="facts"></p>
+        <p class="warn"></p>
+      </div>
+      <div class="money">
+        <p class="price"></p>
+        <div class="ruler" role="img"><span class="paid"></span></div>
+        <p class="normal"></p>
+      </div>
+      <button class="save" type="button" aria-pressed="false">Save</button>
+    </li>
+  </template>
+  <script src="app.js"></script>
+</body>
+</html>

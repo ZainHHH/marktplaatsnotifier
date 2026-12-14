@@ -1,0 +1,19 @@
+MARKTPLAATS BOT - START HERE
+
+This is a clean copy of a Discord bot that looks for cheap gaming hardware on Marktplaats.
+There are no tokens or keys in it: you use your own.
+
+THE EASY WAY, WITH CLAUDE
+1. Unzip this folder somewhere, for example in Documents.
+2. Open Claude Code and choose this folder.
+3. Say: "Read CLAUDE.md and help me set up this bot, step by step."
+
+YOU NEED
+- A Windows PC with the free .NET 10 SDK: https://dotnet.microsoft.com/download
+- Your own Discord bot and its token. Make one at https://discord.com/developers/applications
+- Your own Discord server, with a channel for the deals
+
+WITHOUT CLAUDE: follow "Setup" in README.md, then double-click start.bat.
+
+NEVER share your bot token, and never paste it in a chat (not in Claude either).
+Only paste it in the bot's own window when it asks for it.

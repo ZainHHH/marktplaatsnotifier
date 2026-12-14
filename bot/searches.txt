@@ -1,0 +1,157 @@
+# =====================================================================================
+# Deal sniper: modern gaming hardware on Marktplaats.nl (updated 1 Dec 2026)
+#
+# name;max price;category;skip words;urgent;key=value...
+#   kind=     = gpu, pc, cpu, ram, mb, ssd, monitor, console, controller or other: the bot works out the EXACT product
+#               (e.g. "RTX 4070 Ti Super", "DDR5 32GB 6000+") and compares it with that product's normal used price
+#               (products.txt, kept up to date from the listings the bot sees). The max price is not used then.
+#   query=    = what's typed into Marktplaats. Searches with the same query share one request (cards + PCs).
+#   priority= = 1 every round (~2 min), 2 every 3rd round (~6 min), 3 every 5th round (~10 min)
+#   ping=     = laptops and other searches without kind=: ping only at or under this price (they never get Steal/Bargain labels)
+#   category  = Marktplaats subcategory: 353 graphics cards, 328 desktop PCs, 343 CPUs, 331 RAM, 335 motherboards,
+#               333 SSDs, 336 monitors, 2954 PS5, 2955 Xbox, 2943/3246 Switch consoles, 2801/2803/1629/1743 controllers
+#
+# Posted: fixed prices 20%+ under the normal price (✅ Good deal, no ping), 35%+ (🔥 Bargain), 50%+ (💎 Steal).
+# Broken, box-only, accessories, trades, wanted ads and likely scams are always skipped.
+# =====================================================================================
+
+# ---------- Priority 1: graphics cards and gaming PCs (RTX 3070 and newer, RX 6700 XT class and newer) ----------
+gpu rtx 3070;0;353;;;query=rtx 3070;kind=gpu
+pc rtx 3070;0;328;;;query=rtx 3070;kind=pc
+gpu rtx 3080;0;353;;;query=rtx 3080;kind=gpu
+pc rtx 3080;0;328;;;query=rtx 3080;kind=pc
+gpu rtx 3090;0;353;;;query=rtx 3090;kind=gpu
+pc rtx 3090;0;328;;;query=rtx 3090;kind=pc
+gpu rtx 4060;0;353;;;query=rtx 4060;kind=gpu
+pc rtx 4060;0;328;;;query=rtx 4060;kind=pc
+gpu rtx 4070;0;353;;;query=rtx 4070;kind=gpu
+pc rtx 4070;0;328;;;query=rtx 4070;kind=pc
+gpu rtx 4080;0;353;;;query=rtx 4080;kind=gpu
+pc rtx 4080;0;328;;;query=rtx 4080;kind=pc
+gpu rtx 4090;0;353;;;query=rtx 4090;kind=gpu
+pc rtx 4090;0;328;;;query=rtx 4090;kind=pc
+gpu rtx 5060;0;353;;;query=rtx 5060;kind=gpu
+pc rtx 5060;0;328;;;query=rtx 5060;kind=pc
+gpu rtx 5070;0;353;;;query=rtx 5070;kind=gpu
+pc rtx 5070;0;328;;;query=rtx 5070;kind=pc
+gpu rtx 5080;0;353;;;query=rtx 5080;kind=gpu
+pc rtx 5080;0;328;;;query=rtx 5080;kind=pc
+gpu rtx 5090;0;353;;;query=rtx 5090;kind=gpu
+pc rtx 5090;0;328;;;query=rtx 5090;kind=pc
+gpu rx 6700;0;353;;;query=rx 6700;kind=gpu
+pc rx 6700;0;328;;;query=rx 6700;kind=pc
+gpu rx 6750;0;353;;;query=rx 6750;kind=gpu
+pc rx 6750;0;328;;;query=rx 6750;kind=pc
+gpu rx 6800;0;353;;;query=rx 6800;kind=gpu
+pc rx 6800;0;328;;;query=rx 6800;kind=pc
+gpu rx 6900;0;353;;;query=rx 6900;kind=gpu
+pc rx 6900;0;328;;;query=rx 6900;kind=pc
+gpu rx 6950;0;353;;;query=rx 6950;kind=gpu
+pc rx 6950;0;328;;;query=rx 6950;kind=pc
+gpu rx 7700;0;353;;;query=rx 7700;kind=gpu
+pc rx 7700;0;328;;;query=rx 7700;kind=pc
+gpu rx 7800;0;353;;;query=rx 7800;kind=gpu
+pc rx 7800;0;328;;;query=rx 7800;kind=pc
+gpu rx 7900;0;353;;;query=rx 7900;kind=gpu
+pc rx 7900;0;328;;;query=rx 7900;kind=pc
+gpu rx 9070;0;353;;;query=rx 9070;kind=gpu
+pc rx 9070;0;328;;;query=rx 9070;kind=pc
+
+# ---------- Priority 2: entry AMD cards, CPUs (Intel 12th gen+, Ryzen 7000/8000/9000), RAM, laptops ----------
+gpu rx 6600;0;353;;;query=rx 6600;kind=gpu;priority=2
+pc rx 6600;0;328;;;query=rx 6600;kind=pc;priority=2
+gpu rx 6650;0;353;;;query=rx 6650;kind=gpu;priority=2
+pc rx 6650;0;328;;;query=rx 6650;kind=pc;priority=2
+gpu rx 7600;0;353;;;query=rx 7600;kind=gpu;priority=2
+pc rx 7600;0;328;;;query=rx 7600;kind=pc;priority=2
+gpu rx 9060;0;353;;;query=rx 9060;kind=gpu;priority=2
+pc rx 9060;0;328;;;query=rx 9060;kind=pc;priority=2
+cpu 12400;0;343;;;query=12400;kind=cpu;priority=2
+cpu 12600k;0;343;;;query=12600k;kind=cpu;priority=2
+cpu 12700;0;343;;;query=12700;kind=cpu;priority=2
+cpu 12900;0;343;;;query=12900;kind=cpu;priority=2
+cpu 13400;0;343;;;query=13400;kind=cpu;priority=2
+cpu 13600k;0;343;;;query=13600k;kind=cpu;priority=2
+cpu 13700;0;343;;;query=13700;kind=cpu;priority=2
+cpu 13900;0;343;;;query=13900;kind=cpu;priority=2
+cpu 14400;0;343;;;query=14400;kind=cpu;priority=2
+cpu 14600k;0;343;;;query=14600k;kind=cpu;priority=2
+cpu 14700;0;343;;;query=14700;kind=cpu;priority=2
+cpu 14900;0;343;;;query=14900;kind=cpu;priority=2
+cpu core ultra;0;343;;;query=core ultra;kind=cpu;priority=2
+cpu 7500f;0;343;;;query=7500f;kind=cpu;priority=2
+cpu 7600x;0;343;;;query=7600x;kind=cpu;priority=2
+cpu 7700x;0;343;;;query=7700x;kind=cpu;priority=2
+cpu 5700x3d;0;343;;;query=5700x3d;kind=cpu;priority=2
+cpu 5800x3d;0;343;;;query=5800x3d;kind=cpu;priority=2
+cpu 7800x3d;0;343;;;query=7800x3d;kind=cpu;priority=2
+cpu 7900x;0;343;;;query=7900x;kind=cpu;priority=2
+cpu 7950x;0;343;;;query=7950x;kind=cpu;priority=2
+cpu 8700g;0;343;;;query=8700g;kind=cpu;priority=2
+cpu 9600x;0;343;;;query=9600x;kind=cpu;priority=2
+cpu 9700x;0;343;;;query=9700x;kind=cpu;priority=2
+cpu 9800x3d;0;343;;;query=9800x3d;kind=cpu;priority=2
+cpu 9900x;0;343;;;query=9900x;kind=cpu;priority=2
+cpu 9950x;0;343;;;query=9950x;kind=cpu;priority=2
+ram ddr4 16gb;0;331;;;query=ddr4 16gb;kind=ram;priority=2
+ram ddr4 32gb;0;331;;;query=ddr4 32gb;kind=ram;priority=2
+ram ddr4 64gb;0;331;;;query=ddr4 64gb;kind=ram;priority=2
+ram ddr5 16gb;0;331;;;query=ddr5 16gb;kind=ram;priority=2
+ram ddr5 32gb;0;331;;;query=ddr5 32gb;kind=ram;priority=2
+ram ddr5 48gb;0;331;;;query=ddr5 48gb;kind=ram;priority=2
+ram ddr5 64gb;0;331;;;query=ddr5 64gb;kind=ram;priority=2
+ram ddr5 96gb;0;331;;;query=ddr5 96gb;kind=ram;priority=2
+
+# Laptops for uni: 16GB+ RAM, recent CPU, €200-500, fair prices too (laptops only).
+laptop 16gb;500;339;rtx,gtx,gaming;;min=200;query=notebook;also=laptop|i7;match=category;cpu=new;need=16gb,18gb,24gb,32gb,36gb,48gb,64gb;typical=600;discount=10;priority=2;ping=300
+macbook 16gb;500;325;;;min=400;query=macbook;need=m2,m3,m4,m5+16gb,18gb,24gb,32gb,36gb,48gb,64gb;typical=1100;discount=10;priority=2;ping=450
+
+# ---------- Priority 3: motherboards, SSDs, monitors, consoles, controllers, other hardware ----------
+mb b660;0;335;;;query=b660;kind=mb;priority=3
+mb b760;0;335;;;query=b760;kind=mb;priority=3
+mb z690;0;335;;;query=z690;kind=mb;priority=3
+mb z790;0;335;;;query=z790;kind=mb;priority=3
+mb b860;0;335;;;query=b860;kind=mb;priority=3
+mb z890;0;335;;;query=z890;kind=mb;priority=3
+mb a620;0;335;;;query=a620;kind=mb;priority=3
+mb b650;0;335;;;query=b650;kind=mb;priority=3
+mb x670;0;335;;;query=x670;kind=mb;priority=3
+mb b850;0;335;;;query=b850;kind=mb;priority=3
+mb x870;0;335;;;query=x870;kind=mb;priority=3
+ssd nvme;0;333;;;query=nvme;kind=ssd;priority=3
+ssd m.2;0;333;;;query=m.2 ssd;kind=ssd;priority=3
+monitor 240hz;0;336;;;query=240hz;also=240 hz;kind=monitor;priority=3
+monitor 360hz;0;336;;;query=360hz;also=360 hz;kind=monitor;priority=3
+monitor 165hz;0;336;;;query=165hz;kind=monitor;priority=3
+monitor oled;0;336;;;query=oled monitor;kind=monitor;priority=3
+monitor 4k 144hz;0;336;;;query=4k 144hz;kind=monitor;priority=3
+monitor mini led;0;336;;;query=mini led monitor;kind=monitor;priority=3
+console ps5;0;2954;;;query=ps5;also=playstation 5;kind=console;priority=3
+console xbox series;0;2955;;;query=xbox series;kind=console;priority=3
+console switch oled;0;2943,3246;;;query=switch oled;kind=console;priority=3
+console switch 2;0;2943,3246;;;query=switch 2;kind=console;priority=3
+controller dualsense;0;2801;;;query=dualsense;also=dual sense;kind=controller;priority=3
+controller xbox elite;0;2801,2803,1629,1743;;;query=xbox elite;kind=controller;priority=3
+controller scuf;0;2801,2803,1629,1743;;;query=scuf;kind=controller;priority=3
+controller wolverine;0;2801,2803,1629,1743;;;query=wolverine;kind=controller;priority=3
+controller victrix;0;2801,2803,1629,1743;;;query=victrix;kind=controller;priority=3
+other liquid freezer;0;3018;;;query=liquid freezer;kind=other;priority=3
+other aio 360;0;3018;;;query=aio 360;kind=other;priority=3
+other rm850x;0;3019;;;query=rm850x;kind=other;priority=3
+other 850w;0;3019;;;query=850w;kind=other;priority=3
+other lian li o11;0;326;;;query=lian li o11;kind=other;priority=3
+other elgato;0;341,3086;;;query=elgato;kind=other;priority=3
+other superlight;0;1727;;;query=superlight;kind=other;priority=3
+other viper v3;0;1727;;;query=viper v3;kind=other;priority=3
+other wooting;0;352;;;query=wooting;kind=other;priority=3
+other arctis nova pro;0;37,3037;;;query=arctis nova pro;kind=other;priority=3
+other kraken;0;3018;;;query=kraken;kind=other;priority=3
+other dark rock;0;3018;;;query=dark rock;kind=other;priority=3
+other uni fan;0;3018;;;query=uni fan;kind=other;priority=3
+other 1000w;0;3019;;;query=1000w;kind=other;priority=3
+other apex pro;0;352;;;query=apex pro;kind=other;priority=3
+other huntsman;0;352;;;query=huntsman;kind=other;priority=3
+other cloud iii;0;37,3037;;;query=cloud iii;kind=other;priority=3
+other blackshark;0;37,3037;;;query=blackshark v2 pro;kind=other;priority=3
+other stream deck;0;341,352,3086;;;query=stream deck;kind=other;priority=3
+other wifi 6e;0;3023,3024;;;query=wifi 6e;also=wifi 7;kind=other;priority=3

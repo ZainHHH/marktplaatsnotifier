@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- Windows: the bot runs on the PC and shows a tray icon (Tray.cs) -->
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <!-- Linux (a server): same bot, no tray icon. Build with -r linux-x64 -->
+    <TargetFramework Condition="'$(RuntimeIdentifier)' == 'linux-x64'">net10.0</TargetFramework>
+    <UseWindowsForms Condition="'$(RuntimeIdentifier)' == 'linux-x64'">false</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Discord.Net" Version="3.20.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Keep Discord's Color and Timer names unambiguous; Tray.cs imports these itself -->
+    <Using Remove="System.Drawing" />
+    <Using Remove="System.Windows.Forms" />
+  </ItemGroup>
+
+</Project>

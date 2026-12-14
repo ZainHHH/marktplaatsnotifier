@@ -1,0 +1,257 @@
+# Products the bot knows: kind;name;normal used price;listings it comes from;cheapest NEW shop price (optional)
+# Researched on Marktplaats on 1 Dec 2026 (fixed prices and 'bids from' prices of working items, 15% outliers removed).
+# 0 = fewer than 3 priced listings: the bot waits until it has measured enough prices itself.
+# Shop prices checked 2 Dec 2026 (gpupricehistory.com/nl, Coolblue, official prices): a used one counts as worth at most 90% of new.
+# Listings 0 with a price = an estimate from similar products (2 Dec 2026): Marktplaats had too few priced listings. The bot blends in its own measurements over time.
+
+# Graphics cards (NVIDIA) · priority 1
+gpu;RTX 3070;350;16
+gpu;RTX 3070 Ti;420;8
+gpu;RTX 3080;480;15
+gpu;RTX 3080 Ti;680;11
+gpu;RTX 3090;1400;26
+gpu;RTX 3090 Ti;1550;6
+gpu;RTX 4060;380;10
+gpu;RTX 4060 Ti;500;7
+gpu;RTX 4060 Ti 8GB;399;5
+gpu;RTX 4070;750;5
+gpu;RTX 4070 Super;780;0
+gpu;RTX 4070 Ti;800;5
+gpu;RTX 4070 Ti Super;900;0
+gpu;RTX 4080;1400;3
+gpu;RTX 4080 Super;1450;5
+gpu;RTX 4090;2900;6
+gpu;RTX 5060;470;7;458
+gpu;RTX 5060 Ti;700;7;650
+gpu;RTX 5060 Ti 8GB;590;4
+gpu;RTX 5070;900;15;863
+gpu;RTX 5070 Ti;1400;11;1349
+gpu;RTX 5080;2100;23;1500
+gpu;RTX 5090;5950;39;5687
+
+# Graphics cards (AMD) · priority 1
+gpu;RX 6600;195;5
+gpu;RX 6600 XT;300;10
+gpu;RX 6650 XT;200;3
+gpu;RX 6700 XT;350;9
+gpu;RX 6750 XT;350;3
+gpu;RX 6800;450;3
+gpu;RX 6800 XT;600;3
+gpu;RX 6900 XT;650;0
+gpu;RX 6950 XT;700;0
+gpu;RX 7600;360;8
+gpu;RX 7600 XT;400;0
+gpu;RX 7700 XT;480;0
+gpu;RX 7800 XT;620;6
+gpu;RX 7900 GRE;660;0
+gpu;RX 7900 XT;850;3
+gpu;RX 7900 XTX;900;3
+gpu;RX 9060 XT;550;3;660
+gpu;RX 9060 XT 8GB;0;1
+gpu;RX 9070;620;0;705
+gpu;RX 9070 GRE;560;0
+gpu;RX 9070 XT;950;11;823
+
+# Gaming PCs (by graphics card, with an Intel 12th gen+ or Ryzen 7000+ CPU) · priority 2
+pc;PC with RTX 3070;1350;9
+pc;PC with RTX 3070 Ti;1000;4
+pc;PC with RTX 3080;1400;15
+pc;PC with RTX 3080 Ti;1800;3
+pc;PC with RTX 3090;2400;0
+pc;PC with RTX 4060;820;11
+pc;PC with RTX 4060 Ti;1000;7
+pc;PC with RTX 4070;1680;9
+pc;PC with RTX 4070 Super;1700;9
+pc;PC with RTX 4070 Ti;1920;6
+pc;PC with RTX 4070 Ti Super;2250;4
+pc;PC with RTX 4080;2320;4
+pc;PC with RTX 4080 Super;2500;13
+pc;PC with RTX 4090;5500;3
+pc;PC with RTX 5060;1300;14
+pc;PC with RTX 5060 Ti;2100;13
+pc;PC with RTX 5070;2000;20
+pc;PC with RTX 5070 Ti;2700;15
+pc;PC with RTX 5080;3250;18
+pc;PC with RTX 5090;9000;11
+pc;PC with RX 6600;650;0
+pc;PC with RX 7600;850;4
+pc;PC with RX 7600 XT;1100;0
+pc;PC with RX 6700 XT;950;0
+pc;PC with RX 6800;1050;0
+pc;PC with RX 6800 XT;1100;0
+pc;PC with RX 7700 XT;1300;4
+pc;PC with RX 7800 XT;1350;3
+pc;PC with RX 7900 XT;2520;4
+pc;PC with RX 7900 XTX;2400;0
+pc;PC with RX 9060 XT;1620;8
+pc;PC with RX 9070;1700;0
+pc;PC with RX 9070 XT;2650;13
+
+# CPUs (Intel 12th gen and newer) · priority 3
+cpu;i5-12400 /F;100;7
+cpu;i5-12500 /F;110;0
+cpu;i5-12600 K/KF;150;5
+cpu;i5-13400 /F;140;0
+cpu;i5-13500 /F;160;0
+cpu;i5-13600 K/KF;190;0
+cpu;i5-14400 /F;150;0
+cpu;i5-14500 /F;170;0
+cpu;i5-14600 K/KF;220;0
+cpu;i7-12700 /F;170;0
+cpu;i7-12700 K/KF;180;3
+cpu;i7-13700 /F;230;0
+cpu;i7-13700 K/KF;300;8
+cpu;i7-14700 /F;270;0
+cpu;i7-14700 K/KF;250;9
+cpu;i9-12900 /F;220;0
+cpu;i9-12900 K/KF;250;0
+cpu;i9-13900 /F;300;0
+cpu;i9-13900 K/KF;330;3
+cpu;i9-14900 /F;300;0
+cpu;i9-14900 K/KF;320;8
+cpu;Core Ultra 5 245K;170;0
+cpu;Core Ultra 7 265K;260;0
+cpu;Core Ultra 9 285K;400;0
+
+# CPUs (AMD Ryzen 7000 / 8000 / 9000, plus 5800X3D / 5700X3D) · priority 3
+cpu;Ryzen 5700X3D;210;0
+cpu;Ryzen 5800X3D;250;0
+cpu;Ryzen 7500F;115;8
+cpu;Ryzen 7600;110;3
+cpu;Ryzen 7600X;100;14
+cpu;Ryzen 7700;170;5
+cpu;Ryzen 7700X;160;10
+cpu;Ryzen 7800X3D;240;7
+cpu;Ryzen 7900;230;0
+cpu;Ryzen 7900X;250;3
+cpu;Ryzen 7900X3D;360;0
+cpu;Ryzen 7950X;340;0
+cpu;Ryzen 7950X3D;400;3
+cpu;Ryzen 8400F;90;5
+cpu;Ryzen 8600G;125;0
+cpu;Ryzen 8700G;200;3
+cpu;Ryzen 9600;130;0
+cpu;Ryzen 9600X;135;10
+cpu;Ryzen 9700X;220;5
+cpu;Ryzen 9800X3D;340;4
+cpu;Ryzen 9900X;300;0
+cpu;Ryzen 9900X3D;430;0
+cpu;Ryzen 9950X;470;0
+cpu;Ryzen 9950X3D;500;0
+
+# RAM (desktop kits) · priority 4
+ram;DDR4 16GB 3200;100;12
+ram;DDR4 16GB 3600+;100;14
+ram;DDR4 32GB 3200;220;6
+ram;DDR4 32GB 3600+;260;8
+ram;DDR4 64GB 3200;400;3
+ram;DDR4 64GB 3600+;470;4
+ram;DDR5 16GB 4800-5600;140;4
+ram;DDR5 16GB 6000+;280;5
+ram;DDR5 32GB 4800-5600;450;8
+ram;DDR5 32GB 6000+;480;11
+ram;DDR5 32GB 6000+ CL30;490;4
+ram;DDR5 48GB 6000+;800;3
+ram;DDR5 64GB 4800-5600;900;3
+ram;DDR5 64GB 6000+;990;14
+ram;DDR5 64GB 6000+ CL30;980;6
+ram;DDR5 96GB 4800-5600;1100;3
+ram;DDR5 96GB 6000+;1400;3
+ram;DDR5 128GB 4800-5600;0;1
+
+# Motherboards (match the CPUs above) · priority 5
+mb;B660 DDR4;80;0
+mb;B660 DDR5;95;0
+mb;B760 DDR4;90;0
+mb;B760 DDR5;105;10
+mb;Z690 DDR4;120;0
+mb;Z690 DDR5;210;10
+mb;Z790 DDR4;150;0
+mb;Z790 DDR5;200;25
+mb;B860;150;0
+mb;Z890;320;5
+mb;A620;70;0
+mb;B650;120;12
+mb;B650E;170;0
+mb;X670;150;0
+mb;X670E;215;7
+mb;B850;145;12
+mb;X870;230;12
+mb;X870E;310;4
+
+# SSDs (NVMe, internal) · priority 6
+ssd;NVMe 500GB Gen3;50;10
+ssd;NVMe 500GB Gen4;90;3
+ssd;NVMe 500GB (all);50;18
+ssd;NVMe 1TB Gen3;130;4
+ssd;NVMe 1TB Gen4;175;6
+ssd;NVMe 1TB (all);130;11
+ssd;NVMe 2TB Gen3;250;6
+ssd;NVMe 2TB Gen4;300;10
+ssd;NVMe 2TB Gen5;350;3
+ssd;NVMe 2TB (all);280;16
+ssd;NVMe 4TB Gen4;430;12
+ssd;NVMe 4TB Gen5;750;3
+ssd;NVMe 4TB (all);450;15
+ssd;NVMe 8TB (all);1420;4
+
+# Gaming monitors · priority 7
+monitor;1080p 240-280Hz;170;26
+monitor;1080p 360Hz+;220;9
+monitor;1440p 165-180Hz;115;31
+monitor;1440p 240-280Hz;250;15
+monitor;1440p 360Hz+;300;0
+monitor;4K 144Hz;250;35
+monitor;4K 165-180Hz;320;0
+monitor;4K 240-280Hz;410;6
+monitor;1440p 240-280Hz OLED;350;11
+monitor;1440p 360Hz+ OLED;420;6
+monitor;1080p 360Hz+ OLED;0;1
+monitor;4K 240-280Hz OLED;550;12
+monitor;4K 360Hz+ OLED;0;2
+monitor;1440p 165-180Hz Mini-LED;200;0
+monitor;4K 144Hz Mini-LED;350;0
+monitor;4K 165-180Hz Mini-LED;400;0
+monitor;4K 240-280Hz Mini-LED;400;4
+
+# Consoles · priority 8
+console;PS5 Disc (original/unknown);800;28;639
+console;PS5 Digital (original);850;36;597
+console;PS5 Slim Disc;770;6;639
+console;PS5 Slim Digital;790;12;597
+console;PS5 Pro;1200;20;900
+console;Xbox Series X;800;13;800
+console;Xbox Series S;450;28;500
+console;Nintendo Switch OLED;200;30;350
+console;Nintendo Switch 2;450;13;500
+
+# Controllers · priority 9
+controller;DualSense;45;15
+controller;DualSense Edge;140;16
+controller;Xbox Elite Series 2;95;17
+controller;Scuf (any);130;18
+controller;Razer Wolverine V2/V3;90;13
+controller;Victrix Pro BFG;100;7
+
+# Other hardware (popular models only) · priority 10
+other;Arctic Liquid Freezer (II/III);60;15
+other;AIO 360mm (any brand);65;5
+other;Corsair RM850x/e PSU;110;10
+other;850W Gold PSU (any brand);130;4
+other;Lian Li O11 case;65;4
+other;Elgato capture card (HD60 X / 4K X);75;8
+other;Logitech G Pro X Superlight (1/2);60;32
+other;Razer Viper V3 (Pro);60;21
+other;Wooting 60HE/80HE;120;27
+other;SteelSeries Arctis Nova Pro;140;19
+other;NZXT Kraken AIO;125;10
+other;be quiet! Dark Rock (Pro);35;16
+other;Lian Li UNI FAN 3-pack;70;0
+other;1000W Gold/Platinum PSU;130;14
+other;SteelSeries Apex Pro;105;30
+other;Razer Huntsman;60;44
+other;HyperX Cloud III;50;7
+other;Razer BlackShark V2 Pro;75;4
+other;Elgato Stream Deck MK.2;80;8
+other;Elgato Stream Deck XL;180;12
+other;Wi-Fi 6E/7 adapter;0;1
